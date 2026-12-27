@@ -104,20 +104,6 @@ antigravity-dev-skills/
 | `doc-coauthoring` | Structured workflow for co-authoring specs, proposals, and technical docs. | Upstream (not specified in source) |
 | `writing-guidelines` | Review documentation and prose for clarity, voice, and writing guidelines. | Upstream (vercel; no license file in source) |
 
-## Skipped Skills (9)
-
-The following non-programming creative, office, communications, and OS-utility skills were intentionally excluded:
-
-- `algorithmic-art` (p5.js generative art)
-- `canvas-design` (static visual art posters in PNG/PDF)
-- `docx` (Word document creation/editing)
-- `internal-comms` (company status reports, newsletters, FAQs)
-- `pdf` (PDF manipulation, forms, OCR)
-- `pptx` (PowerPoint slide decks)
-- `screenshot` (desktop/OS screenshot utility)
-- `theme-factory` (styling themes for slides/docs/reports)
-- `xlsx` (Excel/spreadsheet manipulation)
-
 ## Licensing & Attribution
 
 This repository aggregates third-party and community skills without altering their content or license notices. Each skill remains under its own upstream license (preserved in its directory's `LICENSE` / `LICENSE.txt` or `SKILL.md` frontmatter where provided). Please review individual skill directories for exact terms before redistribution.
